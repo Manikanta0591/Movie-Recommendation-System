@@ -1,0 +1,110 @@
+/* Background */
+.stApp{
+    background:#0b0b0b;
+    color:white;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:50px;
+    border-radius:20px;
+    background:linear-gradient(135deg,#111,#1c1c1c,#111);
+    margin-bottom:40px;
+}
+
+.hero h1{
+    color:#E50914;
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.hero h3{
+    color:#cccccc;
+    font-weight:400;
+}
+
+/* Button */
+
+.stButton>button{
+    background:#E50914;
+    color:white;
+    height:55px;
+    font-size:20px;
+    border-radius:10px;
+    border:none;
+    font-weight:bold;
+}
+
+.stButton>button:hover{
+    background:#ff1f1f;
+    color:white;
+}
+
+/* Cards */
+
+.movie-card{
+
+    background:#1b1b1b;
+
+    border-radius:18px;
+
+    min-height:320px;
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+    transition:.35s;
+}
+
+.movie-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(229,9,20,.5);
+
+}
+
+.poster{
+
+    font-size:80px;
+
+}
+
+.movie-name{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    line-height:1.5;
+
+    overflow-wrap:anywhere;
+}
+
+/* Footer */
+
+.footer{
+
+    text-align:center;
+
+    color:#9e9e9e;
+
+    padding:20px;
+}
